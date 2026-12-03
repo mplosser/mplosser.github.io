@@ -19,9 +19,9 @@ nav_tooltip: Code, data, and supplementary materials
 
 **code:** coming soon
 
-**economic capital output:** [bec_economic_capital.csv.zip](/assets/data/bec/bec_economic_capital.csv.zip) (1997Q2–2025Q1)
+**economic capital output:** [bec_economic_capital.csv.zip](/assets/data/bec/bec_economic_capital.csv.zip) (1997Q2–2025Q1; EC and R-EC with their present-value components and interest-rate and credit-spread sensitivities; data dictionary and release notes inside)
 
-**estimated deposit betas:** [bec_deposit_betas.csv.zip](/assets/data/bec/bec_deposit_betas.csv.zip) (1997Q2–2025Q1)
+**estimated deposit betas:** [bec_deposit_betas.csv.zip](/assets/data/bec/bec_deposit_betas.csv.zip) (1997Q2–2025Q1; data dictionary and release notes inside)
 
 ### Bank Reserve Holdings
 
