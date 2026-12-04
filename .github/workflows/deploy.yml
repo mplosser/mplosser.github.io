@@ -67,7 +67,9 @@ permissions:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    # ubuntu-latest moved to 26.04 (2026-12), which has no prebuilt Ruby 3.3.5; pin the
+    # image the last working deploy used until the Ruby version is bumped.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
